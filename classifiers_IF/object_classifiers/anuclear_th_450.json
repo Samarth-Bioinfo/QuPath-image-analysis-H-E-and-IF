@@ -1,0 +1,14 @@
+{
+  "object_classifier_type": "SimpleClassifier",
+  "function": {
+    "classifier_fun": "ClassifyByMeasurementFunction",
+    "measurement": "ROI: 0.65 µm per pixel: Hoechst: Mean",
+    "pathClassBelow": "Ignore*",
+    "threshold": 450.0
+  },
+  "pathClasses": [
+    "Ignore*"
+  ],
+  "filter": "DETECTIONS_ALL",
+  "timestamp": 1797542050777
+}

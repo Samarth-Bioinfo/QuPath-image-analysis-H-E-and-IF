@@ -1,0 +1,111 @@
+{
+  "object_classifier_type": "OpenCVMLClassifier",
+  "featureExtractor": {
+    "feature_extractor_type": "NormalizedFeatureExtractor",
+    "featureExtractor": {
+      "feature_extractor_type": "DefaultFeatureExtractor",
+      "measurements": [
+        "ROI: 0.65 µm per pixel: CD45: Mean",
+        "ROI: 0.65 µm per pixel: CD45: Std.dev.",
+        "ROI: 0.65 µm per pixel: CD45: Min",
+        "ROI: 0.65 µm per pixel: CD45: Max",
+        "ROI: 0.65 µm per pixel: CD45: Median"
+      ]
+    },
+    "normalizer": {
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scales": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "missingValue": 0.0
+    }
+  },
+  "classifier": {
+    "class": "ANN_MLP",
+    "statmodel": {
+      "opencv_ml_ann_mlp": {
+        "format": 3,
+        "layer_sizes": [
+          5,
+          2
+        ],
+        "activation_function": "SIGMOID_SYM",
+        "f_param1": 1.0,
+        "f_param2": 1.0,
+        "min_val": -0.94999999999999996,
+        "max_val": 0.94999999999999996,
+        "min_val1": -0.97999999999999998,
+        "max_val1": 0.97999999999999998,
+        "training_params": {
+          "train_method": "RPROP",
+          "dw0": 0.10000000000000001,
+          "dw_plus": 1.2,
+          "dw_minus": 0.5,
+          "dw_min": 1.1920928955078125e-07,
+          "dw_max": 50.0,
+          "term_criteria": {
+            "epsilon": 0.01,
+            "iterations": 1000
+          }
+        },
+        "input_scale": [
+          0.0014103578307714361,
+          -1.3048098904556018,
+          0.002589751657686976,
+          -0.93947633197143376,
+          0.003403234544172541,
+          -1.6305618599367286,
+          0.00048201682000059226,
+          -1.0679593877073728,
+          0.0015964468408827498,
+          -1.3327670376636156
+        ],
+        "output_scale": [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "inv_output_scale": [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "weights": [
+          [
+            2.2756074395159041,
+            -2.4589756083381862,
+            3.4156791400692685,
+            -3.738074580875602,
+            2.7180779686122825,
+            -3.8041755600286051,
+            2.2588313843278258,
+            -2.4962451946841826,
+            2.3548182718959811,
+            -2.4355991742433987,
+            -0.23069710024941809,
+            -0.71946072097318603
+          ]
+        ]
+      }
+    }
+  },
+  "pathClasses": [
+    "CD45+",
+    "CD45-"
+  ],
+  "requestProbabilityEstimate": false,
+  "filter": "CELLS",
+  "timestamp": 1797543510239
+}
